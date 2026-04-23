@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: white;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* LOBBY */
+#lobby {
+  position: fixed;
+  inset: 0;
+  background: #020617;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  z-index: 999;
+}
+
+#lobby h1 {
+  font-size: 28px;
+}
+
+.options button {
+  padding: 15px 30px;
+  border-radius: 12px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.options button:hover {
+  background: #2563eb;
+}
+
+/* HEADER */
+.topbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* VIDEOS */
+#videos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding-top: 70px;
+  gap: 20px;
+}
+
+/* TARJETAS */
+.video-wrapper {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  background: black;
+  box-shadow: 0 0 25px rgba(56,189,248,0.2);
+  transition: 0.3s;
+}
+
+.video-wrapper:hover {
+  transform: scale(1.03);
+}
+
+video {
+  width: 320px;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* LABEL */
+.label {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  background: rgba(0,0,0,0.6);
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+/* CONTROLES */
+.controls {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* BOTONES */
+.btn {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  background: #1e293b;
+  color: white;
+  transition: 0.2s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #2563eb;
+}
+
+.btn:active {
+  transform: scale(0.9);
+}
+
+/* BOTÓN END */
+.red {
+  background: #ef4444;
+}
+
+/* OFF */
+.off {
+  background: #334155 !important;
+}
+
+#remoteVideos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}

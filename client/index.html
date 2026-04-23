@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Call App</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- 🔥 LOBBY -->
+<div id="lobby">
+  <h1>Entrar a la llamada</h1>
+
+  <div class="options">
+    <button id="audioMode">📞 Solo audio</button>
+    <button id="videoMode">🎥 Con cámara</button>
+  </div>
+</div>
+
+<header class="topbar">
+  <h2>● En llamada</h2>
+</header>
+
+<main id="videos">
+  <div class="video-wrapper">
+    <video id="localVideo" autoplay muted></video>
+    <span class="label">Tú</span>
+  </div>
+
+  <div id="remoteVideos"></div>
+</main>
+
+<div class="controls">
+  <button id="camera" class="btn"><i class="fa-solid fa-video"></i></button>
+  <button id="mic" class="btn"><i class="fa-solid fa-microphone"></i></button>
+  <button id="end" class="btn red"><i class="fa-solid fa-phone-slash"></i></button>
+</div>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
